@@ -12,3 +12,5 @@ study-site/.claude/
 *.wav
 *.mp4
 *.pdf
+# Lecture transcripts (private — never publish)
+transcripts/
