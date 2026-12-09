@@ -1,6 +1,10 @@
 # Course materials (copyrighted / large) — not published
 Module2/
 Module3/
+Module4/
+Module5/
+Module6/
+Exercises for the Optional Class.docx
 # Local tooling, audio, transcripts, rendered page images, model caches
 _tools/
 _extract/
@@ -8,9 +12,14 @@ _extract/
 study-site/node_modules/
 study-site/dist/
 study-site/.claude/
+final-site/node_modules/
+final-site/dist/
 .claude/
 *.wav
 *.mp4
 *.pdf
 # Lecture transcripts (private — never publish)
 transcripts/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
