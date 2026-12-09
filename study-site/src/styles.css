@@ -71,6 +71,16 @@ h3 { font-size: 1.1rem; margin: 1.1rem 0 .5rem; }
 .hero a { color: #fff; }
 .hero .btn { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.35); color: #fff; }
 .hero .btn.primary { background: #fff; color: var(--brand-2); }
+/* link to the Final site (Modules 4–6) */
+.final-banner { display: block; text-decoration: none; color: #fff; border: none; cursor: pointer;
+  background: linear-gradient(135deg, #6d28d9, #be185d); transition: transform .12s, box-shadow .12s; }
+.final-banner:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(109, 40, 217, .35); }
+.final-banner .fb-tag { font-size: .8rem; font-weight: 700; letter-spacing: .08em; opacity: .9; }
+.final-banner .fb-title { font-size: 1.5rem; font-weight: 800; margin: .15rem 0 .35rem; line-height: 1.3; }
+.final-banner .fb-sub { font-size: .95rem; line-height: 1.55; opacity: .95; }
+.final-banner .fb-go { display: inline-block; margin-top: .75rem; background: #fff; color: #6d28d9; font-weight: 800; padding: .6rem 1.15rem; border-radius: 10px; }
+.nav a.final-link { background: #f59e0b; color: #1c1917; font-weight: 700; }
+.nav a.final-link:hover { background: #fbbf24; color: #1c1917; }
 .stat { font-size: 1.8rem; font-weight: 800; }
 .bar { height: 10px; background: var(--line); border-radius: 99px; overflow: hidden; }
 .bar > i { display: block; height: 100%; background: var(--brand); border-radius: 99px; }

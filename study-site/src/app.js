@@ -114,6 +114,12 @@
         <li><input type="checkbox" data-plan="${p.id}" ${S.plan[p.id] ? 'checked' : ''} aria-label="完成">
         <div class="${S.plan[p.id] ? 'done' : ''}">${p.text}${p.min ? ` <span class="muted small">≈${p.min} 分鐘</span>` : ''} <a href="${p.href}" class="small">前往 →</a></div></li>`).join('')}</ul>`).join('');
     app.innerHTML = `
+      <a class="card final-banner" href="HUMA1710_Final_Study.html">
+        <div class="fb-tag">📣 FINAL 考試溫習區</div>
+        <div class="fb-title">🎯 Final 衝刺站（Modules 4–6）</div>
+        <div class="fb-sub">MC · True/False · Proof of validity · 80 分鐘<br>筆記、Proof 訓練器、三段論、四角對當、謬誤情境、模擬考、閃卡、錯題本</div>
+        <span class="fb-go">撳呢度入去 ▶</span>
+      </a>
       <div class="card hero">
         <h1>HUMA1710 Midterm 衝刺站</h1>
         <div>Modules 2 & 3 · MC + True/False · 50 分鐘 · LT-B</div>
